@@ -1,10 +1,16 @@
 # atlas-042-juce-plugins
 
-12 mixing/FX plugins (Clipper, Comp, De-esser, MultiBandComp, Tilt-EQ, etc.)
+**Mix bus** · Shape mix bus compression with a linked detector.
+
+![Atlas 042 Mix bus CLAP editor with Input, Attack, Release and Ceiling controls](docs/screenshot.png)
+
+[More in EQ and dynamics](https://github.com/offlineartisan/gedk-atlas#eq-and-dynamics) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [jcurtis4207/Juce-Plugins](https://github.com/jcurtis4207/Juce-Plugins) (MIT) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — 12 mixing/FX plugins (Clipper, Comp, De-esser, MultiBandComp, Tilt-EQ, etc.)
 
 ## Download (Linux & macOS CLAP)
 
